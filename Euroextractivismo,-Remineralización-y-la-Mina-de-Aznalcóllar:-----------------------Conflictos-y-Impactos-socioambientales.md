@@ -6,10 +6,7 @@ Universidade Federal da Paraíba – Brasil (Professora)
 
 Universidad Pablo de Olavide – España (Doctoranda)
 
-Red de Investigación sobre Impactos Sociales y Ambientales de la Minería
+Red de Investigación sobre Impactos Sociales y Ambientales de la Minería www.redisam.com 
 
-www.redisam.com 
-Mapa de Conflictos Socioambientales de la Minería en Andalucía (España) y Portugal 
- 
-www.uhu.es/mcm/
+Mapa de Conflictos Socioambientales de la Minería en Andalucía (España) y Portugal  www.uhu.es/mcm/
 
