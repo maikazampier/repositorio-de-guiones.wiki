@@ -1,5 +1,4 @@
 **Maika Zampier**
-
 https://orcid.org/0000-0002-9594-7488
 
 Professora Departamento de Ciências Sociais Aplicadas – CCAE
