@@ -21,8 +21,9 @@ Mapa de Conflictos Socioambientales de la Minería en Andalucía (España) y Por
 
 # Derrame de Minas y Salud Pública (1847-1850)
 
+[1ª caso](http://uhu.es/mcm/#)
 
-![http://uhu.es/mcm/img//foto66.jpg](http://uhu.es/mcm/img//foto66.jpg)
+
 
 
 
