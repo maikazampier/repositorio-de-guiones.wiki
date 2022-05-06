@@ -22,9 +22,9 @@ Mapa de Conflictos Ambientales Minero en Andalucía y Portugal  [www.uhu.es/mcm
 * 
 * Faja Pirítica Ibérica 
 * Andalucía
-* Mina de Aznalcóllar
-Amputación Ecológica
-<iframe src="https://giphy.com/embed/vuFD6gPAqGaWFY3xgU" width="480" height="268" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/andaluca-amputacinecolgica-aznalcllar-vuFD6gPAqGaWFY3xgU">via GIPHY</a></p>
+* Mina de Aznalcóllar [Amputación Ecológica](https://giphy.com/embed/vuFD6gPAqGaWFY3xgU)
+
+ 
 
 
 
