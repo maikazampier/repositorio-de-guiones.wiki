@@ -15,7 +15,16 @@ Redisam www.redisam.com
 # #Euroextractivismo Minero :hammer_and_pick: Remineralización :warning::euro:
 
 * The Raw Material Initiative (La Iniciativa de las Materias Primas) [COM(2008)699](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52008DC0699&qid=1651873317243&from=EN) 
+
+<img width="470" alt="image" src="https://user-images.githubusercontent.com/105061103/167317606-74bc197e-dc98-4288-a88b-9a7f3b9e449d.png">
+
+
+
 * Unión Europea :eu: 
+![image](https://user-images.githubusercontent.com/105061103/167317182-a4b468d0-65af-41d3-ba03-7b221f451e63.png)
+
+
+
 * Euromines - [European Association of Mining Industries, Metal Ores & Industrial Minerals](https://www.euromines.org/) (1996) 
 * EIT Raw Materials - [The European Institute of Innovation and Technology on Raw Materials](https://eitrawmaterials.eu/)
 * EIP Raw Materials - [The European Innovation Partnership (EIP) on Raw Materials](https://ec.europa.eu/growth/sectors/raw-materials/eip_en)
@@ -24,13 +33,20 @@ Redisam www.redisam.com
 ![Imagem Mapa Euroextractivismo ](https://user-images.githubusercontent.com/105061103/167298858-10a1eebd-ad29-4523-add0-f5c7563e72b8.png)
 
 
-# # Mina de Aznalcóllar
 
-* Faja Pirítica Ibérica 
+# # Mina de Aznalcóllar 
+![image](https://user-images.githubusercontent.com/105061103/167317303-578ea58c-e0e5-4fcc-88cf-9c52d038841c.png)
+ 
+
+* Faja Pirítica Ibérica (España)
 * Junta de Andalucía
-* Mapa de Conflictos Ambientales Minero en Andalucía y Portugal  [www.uhu.es/mcm/ ](www.uhu.es/mcm/ ) 
+* Maior desastre ambiental minero de Europa 1998
+* Mudanza en la legislación comunitaria
+
  
 # # 05 Casos Aznalcóllar (02 historicos y 03 actuales)
+
+* Mapa de Conflictos Ambientales Minero en Andalucía y Portugal  [www.uhu.es/mcm/ ](www.uhu.es/mcm/ ) 
 
 
 ##  1. Derrame de Minas y Salud Pública (1847-1850)
@@ -47,7 +63,7 @@ Redisam www.redisam.com
 ## 3. Movilización contra el traslado de residuos tóxicos y del polo químico de Huelva a Mina de Aznalcóllar (1994)
 <img width="721" alt="Ficha 01 FOTO 01 1994  " src="https://user-images.githubusercontent.com/105061103/167308316-332dd24c-9abd-411d-89ec-727f12daa889.png">
 
-<img width="737" alt="Ficha 01 FOTO 02 1994 " src="https://user-images.githubusercontent.com/105061103/167308324-d4ffcb12-e53e-4202-b32f-b6f840c3ad47.png">
+
 
 
 ## 4. El crimen Ambiental de Boliden en Aznalcóllar/España(1998)
@@ -64,17 +80,23 @@ Redisam www.redisam.com
 
 
 
-# # Conflictos y Impactos ambientales
+# # Conflictos y Impactos Ambientales - 
 
 * Ayuntamiento Casos Antigos X Casos Actuales
-* Contaminación fluvial
+* Contaminación Fluvial
 * Sentinelas 
 * Junta de Andalucía
-* Empresas 
+* Soluciones Tecnológicas
 
-Boliden
+* Diversos actores y tipos de conflictos 
+Umbrales bajos de convivencia con la minería
 
-Minera los Frailes/Grupo México
+* Empresas Transnacionales
+
+Mina registrada por el empresario minero inglés Federico Burr - inglesa
+Mina de la Empresa Boliden - sueca
+Minera los Frailes/ Grupo México - mexicana
+
 
 
 
