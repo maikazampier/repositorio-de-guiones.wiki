@@ -18,7 +18,7 @@ Redisam www.redisam.com
 
 
 * Unión Europea :eu: 
-![image](https://user-images.githubusercontent.com/105061103/167317182-a4b468d0-65af-41d3-ba03-7b221f451e63.png)
+* Empresas europeas y patronales ![image](https://user-images.githubusercontent.com/105061103/167317182-a4b468d0-65af-41d3-ba03-7b221f451e63.png)
 
 
 
@@ -29,22 +29,17 @@ Redisam www.redisam.com
 * [Horizon Europa (HE)](https://ec.europa.eu/info/research-and-innovation/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en)
 ![Imagem Mapa Euroextractivismo ](https://user-images.githubusercontent.com/105061103/167298858-10a1eebd-ad29-4523-add0-f5c7563e72b8.png)
 
-
-
-# # Mina de Aznalcóllar 
-![image](https://user-images.githubusercontent.com/105061103/167317303-578ea58c-e0e5-4fcc-88cf-9c52d038841c.png)
  
+# # Aznalcóllar: ¡Hasta la última Pirita!
 
 * Faja Pirítica Ibérica (España)
-* Junta de Andalucía
+* 05 Casos del Mapa (02 historicos y 03 actuales) 
+* Mapa de Conflictos Ambientales Minero en Andalucía y Portugal  [www.uhu.es/mcm/ ](www.uhu.es/mcm/ )
+
 * Maior desastre ambiental minero de Europa 1998
-* Mudanza en la legislación comunitaria
-
- 
-# # 05 Casos Aznalcóllar (02 historicos y 03 actuales)
-
-* Mapa de Conflictos Ambientales Minero en Andalucía y Portugal  [www.uhu.es/mcm/ ](www.uhu.es/mcm/ ) 
-
+* Junta de Andalucía
+* Quien contamina no paga - Empresa Boliden
+* Mudanza en la legislación comunitaria. [Directiva 2006/21/CE del Parlamento Europeo y del Consejo de 15 de marzo de 2006 sobre la gestión de residuos de industrias extractivas](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02006L0021-20090807)
 
 ##  1. Derrame de Minas y Salud Pública (1847-1850)
 <img width="1250" alt="CASO 01 Aznalcóllar MAPA" src="https://user-images.githubusercontent.com/105061103/167308293-2af38f0c-20ed-4699-b5ae-8a7863b9263d.png">
@@ -77,7 +72,8 @@ Redisam www.redisam.com
 
 
 
-# # Conflictos y Impactos Ambientales - 
+# # Consideraciones: Conflictos y Impactos Ambientales - Pasado y Presente 
+
 
 * Ayuntamiento Casos Antigos X Casos Actuales
 * Contaminación Fluvial
