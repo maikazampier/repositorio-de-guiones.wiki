@@ -94,7 +94,9 @@ Umbrales bajos de convivencia con la minería
 * Empresas Transnacionales
 
 Mina registrada por el empresario minero inglés Federico Burr - inglesa
+
 Mina de la Empresa Boliden - sueca
+
 Minera los Frailes/ Grupo México - mexicana
 
 
