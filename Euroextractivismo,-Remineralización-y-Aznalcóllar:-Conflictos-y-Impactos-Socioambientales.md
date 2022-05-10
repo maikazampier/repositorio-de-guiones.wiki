@@ -20,27 +20,33 @@ Redisam www.redisam.com
 * Unión Europea :eu: 
 * Empresas europeas y patronales ![image](https://user-images.githubusercontent.com/105061103/167317182-a4b468d0-65af-41d3-ba03-7b221f451e63.png)
 
-
-
 * Euromines - [European Association of Mining Industries, Metal Ores & Industrial Minerals](https://www.euromines.org/) (1996) 
 * EIT Raw Materials - [The European Institute of Innovation and Technology on Raw Materials](https://eitrawmaterials.eu/)
 * EIP Raw Materials - [The European Innovation Partnership (EIP) on Raw Materials](https://ec.europa.eu/growth/sectors/raw-materials/eip_en)
 * [Horizon 2020 (H2020)](https://wayback.archive-it.org/12090/20220124080448/https://ec.europa.eu/programmes/horizon2020/en/what-horizon-2020)
 * [Horizon Europa (HE)](https://ec.europa.eu/info/research-and-innovation/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en)
+* 01. Distrito Irlandés de Metales Básicos
+* 02. Distrito Minero de Bergslagen en el Centro de Suecia
+* 03. Municipio de Skelleftea y la Provincia de Norbotten en el Norte de Suecia
+* 04. Región de Laponia en el Norte de Finlandia
+* 05. Kupferschiefer Polaca en el Leste de Polonia divisa con Alemania
+* 06. Distrito Minero de los Balcanes
+* 07. Faja Piritica Ibérica en el Sur de la Península Ibérica (Portugal y España)
 
-[MAPA  Caricatura Euroextractivismo Minero Zampier 2022.pdf](https://github.com/maikazampier/repositorio-de-guiones/files/8663980/MAPA.Caricatura.Euroextractivismo.Minero.Zampier.2022.pdf)
+![Imagen 1](https://user-images.githubusercontent.com/105061103/167697921-01f8e854-2893-4096-b044-aabf8533a8b9.png)
+
 
 
  
 # # Aznalcóllar: ¡Hasta la última Pirita!
 
-* Faja Pirítica Ibérica (España)
-* 05 Casos del Mapa (02 historicos y 03 actuales) 
+* Comunidad Autónoma de Andalucía (España)
+* 05 Casos del Mapa (02 históricos y 03 actuales) 
 * Mapa de Conflictos Ambientales Minero en Andalucía y Portugal  [www.uhu.es/mcm/ ](www.uhu.es/mcm/ )
 
 * Maior desastre ambiental minero de Europa 1998
-* Junta de Andalucía
-* Quien contamina no paga - Empresa Boliden
+* Quien contamina no paga - Empresa sueca Boliden
+* Junta de Andalucía - Corredor Verde del Guadiamar
 * Mudanza en la legislación comunitaria. [Directiva 2006/21/CE del Parlamento Europeo y del Consejo de 15 de marzo de 2006 sobre la gestión de residuos de industrias extractivas](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02006L0021-20090807)
 
 ##  1. Derrame de Minas y Salud Pública (1847-1850)
