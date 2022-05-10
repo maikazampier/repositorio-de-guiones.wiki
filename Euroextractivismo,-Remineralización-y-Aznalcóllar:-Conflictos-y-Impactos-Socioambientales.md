@@ -27,7 +27,9 @@ Redisam www.redisam.com
 * EIP Raw Materials - [The European Innovation Partnership (EIP) on Raw Materials](https://ec.europa.eu/growth/sectors/raw-materials/eip_en)
 * [Horizon 2020 (H2020)](https://wayback.archive-it.org/12090/20220124080448/https://ec.europa.eu/programmes/horizon2020/en/what-horizon-2020)
 * [Horizon Europa (HE)](https://ec.europa.eu/info/research-and-innovation/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en)
-![Imagem Mapa Euroextractivismo ](https://user-images.githubusercontent.com/105061103/167298858-10a1eebd-ad29-4523-add0-f5c7563e72b8.png)
+
+[MAPA  Caricatura Euroextractivismo Minero Zampier 2022.pdf](https://github.com/maikazampier/repositorio-de-guiones/files/8663980/MAPA.Caricatura.Euroextractivismo.Minero.Zampier.2022.pdf)
+
 
  
 # # Aznalcóllar: ¡Hasta la última Pirita!
