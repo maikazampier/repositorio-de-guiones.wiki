@@ -76,12 +76,11 @@ Redisam www.redisam.com
 
 
 * Ayuntamiento Casos Antigos X Casos Actuales
-* Contaminación Fluvial
-* Sentinelas 
-* Junta de Andalucía
+* Contaminación Fluvial/ Salud Pública
+* Centinelas 
 * Soluciones Tecnológicas
-
-* Diversos actores y tipos de conflictos 
+* Diversos actores y tipos de conflictos
+ 
 Umbrales bajos de convivencia con la minería
 
 * Empresas Transnacionales
@@ -91,6 +90,8 @@ Mina registrada por el empresario minero inglés Federico Burr - inglesa
 Mina de la Empresa Boliden - sueca
 
 Minera los Frailes/ Grupo México - mexicana
+
+* Agricultores y campesino de una pequeña comunidad contra empresas del exterior
 
 
 
