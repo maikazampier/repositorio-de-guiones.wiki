@@ -14,13 +14,12 @@ Redisam www.redisam.com
 
 # #Euroextractivismo Minero :hammer_and_pick: Remineralización :warning::euro:
 
-* The Raw Material Initiative (La Iniciativa de las Materias Primas) [COM(2008)699](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52008DC0699&qid=1651873317243&from=EN) 
+* Unión Europea :eu: The Raw Material Initiative (La Iniciativa de las Materias Primas) [COM(2008)699](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52008DC0699&qid=1651873317243&from=EN) 
+![image](https://user-images.githubusercontent.com/105061103/167855767-78493310-9121-4659-89b9-44f08bbc172f.png)
 
+* Euromines - [European Association of Mining Industries, Metal Ores & Industrial Minerals](https://www.euromines.org/) (1996)
+Empresas europeas y patronales ![image](https://user-images.githubusercontent.com/105061103/167317182-a4b468d0-65af-41d3-ba03-7b221f451e63.png)
 
-* Unión Europea :eu: 
-* Empresas europeas y patronales ![image](https://user-images.githubusercontent.com/105061103/167317182-a4b468d0-65af-41d3-ba03-7b221f451e63.png)
-
-* Euromines - [European Association of Mining Industries, Metal Ores & Industrial Minerals](https://www.euromines.org/) (1996) 
 * EIT Raw Materials - [The European Institute of Innovation and Technology on Raw Materials](https://eitrawmaterials.eu/)
 * EIP Raw Materials - [The European Innovation Partnership (EIP) on Raw Materials](https://ec.europa.eu/growth/sectors/raw-materials/eip_en)
 * [Horizon 2020 (H2020)](https://wayback.archive-it.org/12090/20220124080448/https://ec.europa.eu/programmes/horizon2020/en/what-horizon-2020)
@@ -36,7 +35,9 @@ Redisam www.redisam.com
 ![Imagen 1](https://user-images.githubusercontent.com/105061103/167697921-01f8e854-2893-4096-b044-aabf8533a8b9.png)
 
 
+Referencias:
 
+|Badera2015 |Kroger2016 |Kublbock2013 |Nurmi2014 |Perez-Cebada2017 |Solomons2015 |
  
 # # Aznalcóllar: ¡Hasta la última Pirita!
 
@@ -102,6 +103,7 @@ Minera los Frailes/ Grupo México - mexicana
 * Agricultores y campesino de una pequeña comunidad contra empresas del exterior
 
 
+# Referencias
 
 
 
